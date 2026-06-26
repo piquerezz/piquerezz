@@ -15,4 +15,4 @@
 Qualquer dúvida entre em contato
 <a href="n.alexia@escola.pr.gov.br" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"/></a>
 
-![](https://tenor.com/pt-BR/view/pibble-rave-frenchie-dance-dancing-gif-12748083442292696009)
+![](https://media1.tenor.com/m/sOpKWTjlI8kAAAAd/pibble-rave.gif)
